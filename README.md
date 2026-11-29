@@ -35,12 +35,8 @@ An Obsidian community theme reproducing **Typora**'s **GitHub** layout in Light 
 ## Installation
 
 ### Obsidian Community Themes
-1. Open **Settings → Appearance → Themes → Manage**.
+1. View on [Obsidian Community Themes](https://community.obsidian.md/themes/typora-github), or open **Settings → Appearance → Themes → Manage** in Obsidian.
 2. Search for **`Typora GitHub`** and click **Install and use**.
-
-### BRAT (Beta / Pre-listing)
-1. Install the **BRAT** plugin.
-2. Add beta theme: `topos-lab/obsidian-theme-typora-github`.
 
 ### Manual
 1. Download `manifest.json` and `theme.css` from the [latest release](https://github.com/topos-lab/obsidian-theme-typora-github/releases/latest).
@@ -61,5 +57,5 @@ An Obsidian community theme reproducing **Typora**'s **GitHub** layout in Light 
 ## Credits & License
 
 - Inspired by Typora's built-in **GitHub** and **Night** themes.
-- Embeds **Open Sans** (Apache-2.0 / SIL OFL 1.1).
+- Embeds **Open Sans** (Apache-2.0 / SIL OFL 1.1); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Licensed under the [MIT License](LICENSE).
