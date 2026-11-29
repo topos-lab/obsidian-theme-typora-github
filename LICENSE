@@ -20,14 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
-
-Third-Party Attributions:
-
-1. Typora Themes ("GitHub" and "Night")
-   Inspired by Typora's built-in GitHub (Light) and Night (Dark) themes.
-
-2. Open Sans Font
-   Copyright 2020 The Open Sans Project Authors
-   Licensed under the Apache License, Version 2.0 (or SIL Open Font License 1.1).
-   Embedded as WOFF2 data URIs for offline cross-platform consistency.

@@ -183,9 +183,19 @@ body {
 }
 
 /* Keep bare [text] brackets (without URL) in normal text/heading color */
-.cm-s-obsidian span.cm-hmd-barelink:not(:has(.cm-underline)),
+.cm-s-obsidian span.cm-hmd-barelink,
 .cm-s-obsidian span.cm-formatting-link.cm-hmd-barelink {
   color: inherit;
+}
+
+.cm-s-obsidian span.cm-hmd-barelink .cm-underline,
+.cm-s-obsidian span.cm-hmd-barelink.cm-underline {
+  color: var(--link-color);
+}
+
+.cm-s-obsidian span.cm-hmd-barelink .cm-underline:hover,
+.cm-s-obsidian span.cm-hmd-barelink.cm-underline:hover {
+  color: var(--link-color-hover);
 }
 
 /* Keep codeblock language flair clean like Typora (visible on hover/focus) */
@@ -852,16 +862,12 @@ body {
 
 /* Match Typora's li p { margin: 0.5rem 0 } (8px vertical gap between list items) */
 .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-list-line {
-  padding-top: 4px;
-  padding-bottom: 4px;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview .cm-line:not(.HyperMD-list-line) + .cm-line.HyperMD-list-line {
   padding-top: 0;
+  padding-bottom: 0;
 }
 
-.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-list-line:not(:has(+ .cm-line.HyperMD-list-line)) {
-  padding-bottom: 0;
+.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-list-line + .cm-line.HyperMD-list-line {
+  padding-top: 8px;
 }
 
 /* Level 1: solid disc */
